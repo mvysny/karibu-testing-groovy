@@ -143,7 +143,7 @@ to `SearchSpec` through a
 ## Notes for a new maintainer
 
 - **Coordinates.** Maven Central only lets you publish under a namespace you own, so change
-  `group` in `build.gradle.kts` before the first release. `./gradlew clean build publish
+  `group` in `build.gradle` before the first release. `./gradlew clean build publish
   closeAndReleaseStagingRepositories` publishes, given Sonatype credentials and a signing key.
 - **Groovy 4.x.** Groovy is an `api` dependency, so moving to Groovy 5 or 6 forces that version on
   every consumer, and on their Spock, which is built per Groovy version.
