@@ -1,0 +1,13 @@
+.idea
+build
+.gradle
+classes
+local.properties
+*.iml
+out
+.attach_pid*
+.kotlin
+.settings
+.project
+.classpath
+bin/

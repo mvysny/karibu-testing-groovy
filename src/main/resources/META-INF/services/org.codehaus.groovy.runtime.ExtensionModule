@@ -1,0 +1,20 @@
+moduleName = karibu-testing-groovy
+moduleVersion = 1.0.0
+extensionClasses = com.github.mvysny.kaributesting.v10.groovy.ButtonUtils,\
+  com.github.mvysny.kaributesting.v10.groovy.BasicUtils,\
+  com.github.mvysny.kaributesting.v10.groovy.HasValueUtils,\
+  com.github.mvysny.kaributesting.v10.groovy.PrettyPrintTreeUtils,\
+  com.github.mvysny.kaributesting.v10.groovy.BinderUtils,\
+  com.github.mvysny.kaributesting.v10.groovy.UploadUtils,\
+  com.github.mvysny.kaributesting.v10.groovy.RouterLinkUtils,\
+  com.github.mvysny.kaributesting.v10.groovy.LoginFormUtils,\
+  com.github.mvysny.kaributesting.v10.groovy.LocatorExtensionMethods,\
+  com.github.mvysny.kaributesting.v10.groovy.DownloadUtils,\
+  com.github.mvysny.kaributesting.v10.groovy.ContextMenuUtils,\
+  com.github.mvysny.kaributesting.v10.groovy.ComboBoxUtils,\
+  com.github.mvysny.kaributesting.v10.groovy.GridExtensionMethods,\
+  com.github.mvysny.kaributesting.v10.groovy.MockVaadinExtensionMethods,\
+  com.github.mvysny.kaributesting.v10.groovy.FormLayoutUtils,\
+  com.github.mvysny.kaributesting.v10.groovy.ListBoxUtils,\
+  com.github.mvysny.kaributesting.v10.groovy.CheckboxGroupUtils,\
+  com.github.mvysny.kaributesting.v10.groovy.pro.ConfirmDialogExtensionMethods
